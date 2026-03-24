@@ -1,0 +1,55 @@
+# Name of the Flutter project.
+name: linkedout_v2
+# A short description of the project.
+description: A professional networking app clone with a Purple and Pink minimalist theme.
+# Prevents the project from being accidentally published to pub.dev.
+publish_to: 'none'
+# The version of the application.
+version: 1.0.0+1
+
+# Defines the Dart SDK version constraints for the project.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Lists the dependencies required for the application to run.
+dependencies:
+  flutter:
+    sdk: flutter
+  # ... ibang packages
+  google_generative_ai: ^0.4.0 
+
+  # Firebase Core for initializing Firebase services.
+  firebase_core: ^2.24.2
+  # Firebase Authentication for handling user sign-up and login.
+  firebase_auth: ^4.16.0
+  # Cloud Firestore for saving user profiles permanently.
+  cloud_firestore: ^4.13.3
+  # Firebase Storage for uploading files like images and videos.
+  firebase_storage: ^11.7.0
+  # Provides a set of iOS-style icons.
+  cupertino_icons: ^1.0.5
+  # A state management library that allows widgets to listen to changes in state.
+  # Used here for managing authentication and theme state.
+  provider: ^6.1.1 
+  # A package to easily use fonts from fonts.google.com.
+  google_fonts: ^6.1.0
+  # A Flutter plugin for sharing content with other apps.
+  share_plus: ^9.0.0
+  # A Flutter plugin for picking images from the gallery.
+  image_picker: ^1.1.0
+
+  video_player: ^2.5.0
+  url_launcher: ^6.3.2
+
+# Lists the dependencies required for development and testing.
+dev_dependencies:
+  # Provides tools for testing Flutter widgets.
+  flutter_test:
+    sdk: flutter
+  # A set of recommended lints for Flutter projects to enforce good coding practices.
+  flutter_lints: ^3.0.0
+
+# Contains Flutter-specific configurations for the project.
+flutter:
+  # Indicates that the project uses the Material Design library.
+  uses-material-design: true
